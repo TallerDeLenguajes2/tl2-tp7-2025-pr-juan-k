@@ -1,5 +1,6 @@
 public class PresupuestosDetalle
 {
-    public Productos? Producto { get; set; }
+    public int idPresupuesto { get; set; }
+    public int idProducto { get; set; }
     public int cantidad { get; set; }
 }

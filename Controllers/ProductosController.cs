@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+
 [ApiController]
 [Route("[controller]")]
 public class ProductosController : ControllerBase
@@ -8,7 +9,7 @@ public class ProductosController : ControllerBase
     {
         products = new ProductosRepository();
     }
-    [HttpPut("Add/{idP}")]
+    [HttpPut("actualizar/{idP}")]
     public IActionResult updateProduc(int idP, string descripcionP,float precioP)
     {
         if (products.upbdateProduc(idP,descripcionP,precioP))

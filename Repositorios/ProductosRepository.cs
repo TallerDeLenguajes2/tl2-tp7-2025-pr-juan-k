@@ -3,7 +3,7 @@ using Microsoft.Data.Sqlite;
 
 public class ProductosRepository
 {
-    private string stringConnection = "Data Source = DB/Tienda2";
+    private string stringConnection = "Data Source = /DB/Tienda2";
     public ProductosRepository()
     {
 
